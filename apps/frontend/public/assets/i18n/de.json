@@ -11,7 +11,8 @@
             "phone": "Telefonnummer",
             "form-invalid": "Das Formular enthält ungültige Werte.",
             "create-new-user": "Neuen Benutzer erstellen",
-            "save": "Speichern"
+            "save": "Speichern",
+            "user-created-successfully": "Benutzer erfolgreich erstellt"
         },
         "roles": {
             "viewer": "Leser",

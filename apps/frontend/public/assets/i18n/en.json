@@ -11,7 +11,8 @@
             "phone": "Phone number",
             "form-invalid": "The form contains invalid values.",
             "create-new-user": "Create new user",
-            "save": "Save"
+            "save": "Save",
+            "user-created-successfully": "User created successfully"
         },
         "roles": {
             "viewer": "Reader",
