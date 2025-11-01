@@ -1,0 +1,31 @@
+:host {
+    display: grid;
+    padding: 20px;
+    gap: 10px;
+
+    &.view-mode {
+        ::ng-deep {
+            mat-form-field, label {
+                pointer-events: none !important;
+            }
+            .mat-mdc-select-arrow-wrapper {
+                display: none;
+            }
+        }
+    }
+}
+
+h2 {
+    font-weight: bold !important;
+}
+
+.full-name {
+    display: flex;
+    gap: 5px;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.initial-loading-indicator {
+    margin: 0 auto;
+}

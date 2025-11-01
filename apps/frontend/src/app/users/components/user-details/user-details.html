@@ -1,0 +1,78 @@
+@let status = userResource.status();
+<h2 mat-dialog-title>
+    @if(userIdToLoad) {
+        @if(status === 'loading') {
+            {{'users.user-list.data-status.loading' | translate}}
+        } @else if(status === 'error') {
+            {{'users.user-list.data-status.error' | translate}}
+        } @else {
+            {{loadedUser()?.firstName}} {{loadedUser()?.lastName}} (#{{userIdToLoad}})
+        }
+    } @else {
+        {{'users.details.create-new-user' | translate}}
+    }
+</h2>
+@if(status === 'loading') {
+    <mat-spinner class="initial-loading-indicator"></mat-spinner>
+} @else if(status === 'resolved'){
+    <mat-form-field [appearance]="'outline'">
+        <mat-label>{{'users.details.id' | translate}}</mat-label>
+        <input [tabIndex]="tabIndex()" [required]="!viewMode()" matInput [formControl]="userForm.controls.id">
+        <mat-error>{{ 'validation-errors.' + userForm.errors?.['id'] | translate }}</mat-error>
+    </mat-form-field>
+
+    <div class="full-name">
+        <mat-form-field [appearance]="'outline'">
+            <mat-label>{{'users.details.firstname' | translate}}</mat-label>
+            <input [tabIndex]="tabIndex()" [required]="!viewMode()" matInput [formControl]="userForm.controls.firstName">
+            <mat-error>{{ 'validation-errors.' + userForm.errors?.['firstName'] | translate }}</mat-error>
+        </mat-form-field>
+
+        <mat-form-field [appearance]="'outline'">
+            <mat-label>{{'users.details.lastname' | translate}}</mat-label>
+            <input [tabIndex]="tabIndex()" [required]="!viewMode()" matInput [formControl]="userForm.controls.lastName">
+            <mat-error>{{ 'validation-errors.' + userForm.errors?.['lastName'] | translate }}</mat-error>
+        </mat-form-field>
+    </div>
+
+    <mat-form-field [appearance]="'outline'">
+        <mat-label>{{'users.details.email' | translate}}</mat-label>
+        <input [tabIndex]="tabIndex()" [required]="!viewMode()" matInput [formControl]="userForm.controls.email">
+        <mat-error>{{ 'validation-errors.' + userForm.errors?.['email'] | translate }}</mat-error>
+    </mat-form-field>
+
+    <mat-form-field [appearance]="'outline'">
+        <mat-label>{{'users.details.phone' | translate}}</mat-label>
+        <input [tabIndex]="tabIndex()" [required]="!viewMode() && userForm.controls.role.value !== UserRoles.VIEWER" matInput [formControl]="userForm.controls.phoneNumber">
+        <mat-error>{{ 'validation-errors.' + userForm.errors?.['phoneNumber'] | translate }}</mat-error>
+    </mat-form-field>
+
+    <mat-form-field [appearance]="'outline'" [tabIndex]="-1">
+        <mat-label>{{'users.details.birthdate' | translate}}</mat-label>
+        @if(!viewMode()) {
+            <mat-hint>YYYY-MM-DD</mat-hint>
+        }
+        <input [tabIndex]="tabIndex()" [readonly]="viewMode()" [required]="!viewMode() && userForm.controls.role.value === UserRoles.ADMIN" matInput [formControl]="userForm.controls.birthDate">
+        <mat-error>{{ 'validation-errors.' + (userForm.errors?.['birthDate'] || 'invalid-date-format') | translate }}</mat-error>
+    </mat-form-field>
+
+    <mat-form-field [appearance]="'outline'">
+        <mat-label>{{'users.details.role' | translate}}</mat-label>
+        <mat-select [tabIndex]="tabIndex()" [required]="!viewMode() " [formControl]="userForm.controls.role">
+            @for(role of availableRoles; track role) {
+                <mat-option [value]="role">{{'users.roles.' + role | translate}}</mat-option>
+            }
+        </mat-select>
+        <mat-error>{{ 'validation-errors.' + userForm.errors?.['role'] | translate }}</mat-error>
+    </mat-form-field>
+
+    @if(!viewMode()) {
+        <button [disabled]="userForm.invalid || saveInProgress()" matButton="tonal" (click)="saveUser()">
+            @if(saveInProgress()) {
+                <mat-spinner diameter="15"></mat-spinner>
+            } @else {
+                {{'users.details.save' | translate}}
+            }
+        </button>
+    }
+}

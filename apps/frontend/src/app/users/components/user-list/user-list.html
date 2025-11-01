@@ -1,0 +1,47 @@
+<mat-toolbar>
+    @let status = userListResource.status();
+    {{'users.user-list.headline' | translate}}
+    @if(status === 'loading' || status === 'reloading' || status === 'error') { <span class="loading-container"> <mat-spinner [class.invisible]="status ==='error'" diameter="40"></mat-spinner> <i>{{('users.user-list.data-status.' + status) | translate}}</i> </span> }
+    @else if(status === 'resolved') {
+      <mat-form-field class="user-search-field" [appearance]="'fill'" [subscriptSizing]="'dynamic'">
+        <mat-label>{{'users.user-list.search' | translate}}</mat-label>
+        <input matInput (keyup)="applyFilter($event)" placeholder="{{'users.user-list.search' | translate}}" #input>
+      </mat-form-field>
+        <span class="spacer"></span>
+        <button matButton="tonal" (click)="showNewUserDialog()">{{'users.details.create-new-user' | translate}}</button>
+    }
+
+</mat-toolbar>
+
+<mat-table matSort matSortActive="id" matSortDirection="asc" [dataSource]="dataSource()">
+
+  <ng-container matColumnDef="id">
+    <mat-header-cell *matHeaderCellDef mat-sort-header> {{'users.user-list.id' | translate}} </mat-header-cell>
+    <mat-cell *matCellDef="let element"> {{element.id}} </mat-cell>
+  </ng-container>
+
+  <ng-container matColumnDef="lastName">
+    <mat-header-cell *matHeaderCellDef mat-sort-header> {{'users.user-list.name' | translate}} </mat-header-cell>
+    <mat-cell *matCellDef="let element"> {{element.lastName}}, {{element.firstName}} </mat-cell>
+  </ng-container>
+
+  <ng-container matColumnDef="email">
+    <mat-header-cell *matHeaderCellDef mat-sort-header> {{'users.user-list.email' | translate}} </mat-header-cell>
+    <mat-cell *matCellDef="let element"> {{element.email}} </mat-cell>
+  </ng-container>
+
+  <ng-container matColumnDef="role">
+    <mat-header-cell *matHeaderCellDef mat-sort-header> {{'users.user-list.role' | translate}} </mat-header-cell>
+    <mat-cell *matCellDef="let element"> {{('users.roles.' + element.role) | translate}} </mat-cell>
+  </ng-container>
+
+  <mat-header-row *matHeaderRowDef="shownColumns; sticky: true"></mat-header-row>
+  <mat-row *matRowDef="let row; columns: shownColumns;" (click)="showUserDataInDialog(row)"></mat-row>
+  <mat-row *matNoDataRow>
+    <td class="mat-cell" colspan="4">{{'users.user-list.no-matching-found' | translate}}</td>
+  </mat-row>
+</mat-table>
+
+<mat-paginator [pageSize]="25"
+               showFirstLastButtons>
+</mat-paginator>

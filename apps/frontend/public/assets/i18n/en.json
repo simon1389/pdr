@@ -1,0 +1,53 @@
+{
+    "welcome":  "PDR Task - Frontend",
+    "users": {
+        "details": {
+            "id": "User-ID",
+            "firstname": "Firstname",
+            "lastname": "Lastname",
+            "email": "Email-Adress",
+            "role": "Role",
+            "birthdate": "Birthdate",
+            "phone": "Phone number",
+            "form-invalid": "The form contains invalid values.",
+            "create-new-user": "Create new user",
+            "save": "Save"
+        },
+        "roles": {
+            "viewer": "Reader",
+            "editor": "Editor",
+            "admin": "Administrator"
+        },
+        "user-list": {
+            "headline": "User list",
+            "no-matching-found": "No users found matching search-criteria",
+            "id": "User-ID",
+            "name": "Name",
+            "email": "Email-Adress",
+            "role": "Role",
+            "data-status": {
+                "loading": "Userdata is loading...",
+                "reloading": "Reloading data...",
+                "error": "Error loading users!"
+            },
+            "search": "Search name"
+        }
+    },
+    "validation-errors": {
+        "admin-phone-required": "Administrators must have phoneNumber defined",
+        "admin-birthdate-required": "Administrators must have birthdate defined",
+        "editor-phone-required": "Editors must have phoneNumber defined",
+        "invalid-email-format": "Email adress format is invalid",
+        "phone-invalid-format": "Phone number must be in valid format",
+        "email-required": "Email adress is required",
+        "firstname-required": "Firstname is required",
+        "lastname-required": "Lastname is required",
+        "id-must-be-positive": "ID must be a positive number",
+        "invalid-role": "Role must be one of the following: Viewer, Editor, Admin",
+        "invalid-date-format": "Invalid date format (YYYY-MM-DD)"
+    },
+    "errors": {
+        "user-id-already-exists": "User with this ID already exists",
+        "user-not-found": "User not found"
+    }
+}

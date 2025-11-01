@@ -1,0 +1,331 @@
+///* These tokens are generated using https://themes.angular-material.dev/ */
+///* Preview: https://themes.angular-material.dev/?bold-font-weight=700&brand-font-family=Roboto&medium-font-weight=500&plain-font-family=Roboto&regular-font-weight=400&seed-error=%23d32f55&seed-neutral=%2373787d&seed-neutral-variant=%236e7881&seed-primary=%231da4e8&seed-secondary=%2320d2a8&seed-tertiary=%23e4dc46 */
+///* Seed Colors: primary: #1da4e8, secondary: #20d2a8, tertiary: #e4dc46, error: #d32f55, neutral: #73787d, neutral-variant: #6e7881 */
+///* Seed Typography: plain-font-family: Roboto, brand-font-family: Roboto, bold-font-weight: 700, medium-font-weight: 500, regular-font-weight: 400 */
+//
+///* Make sure to import fonts in `<head>` of html */
+///*
+//<style>
+//  @import url('https://fonts.googleapis.com/css2?family=Roboto&family=Roboto&display=swap');
+//</style>
+//
+//OR
+//
+//<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto&family=Roboto&display=swap">
+//*/
+//
+//@use '@angular/material' as mat;
+//
+///* Light Theme */
+//:root,
+//:host {
+//      --mat-sys-brand-font-family: Roboto;
+//      --mat-sys-plain-font-family: Roboto;
+//      --mat-sys-bold-font-weight: 700;
+//      --mat-sys-medium-font-weight: 500;
+//      --mat-sys-regular-font-weight: 400;
+//
+//        --mat-sys-color-primary: rgb(38 100 137);
+//        --mat-sys-color-surface-tint: rgb(38 100 137);
+//        --mat-sys-color-on-primary: rgb(255 255 255);
+//        --mat-sys-color-primary-container: rgb(201 230 255);
+//        --mat-sys-color-on-primary-container: rgb(0 75 111);
+//        --mat-sys-color-secondary: rgb(20 107 85);
+//        --mat-sys-color-on-secondary: rgb(255 255 255);
+//        --mat-sys-color-secondary-container: rgb(164 242 214);
+//        --mat-sys-color-on-secondary-container: rgb(0 81 63);
+//        --mat-sys-color-tertiary: rgb(100 97 21);
+//        --mat-sys-color-on-tertiary: rgb(255 255 255);
+//        --mat-sys-color-tertiary-container: rgb(236 230 141);
+//        --mat-sys-color-on-tertiary-container: rgb(76 73 0);
+//        --mat-sys-color-error: rgb(143 73 83);
+//        --mat-sys-color-on-error: rgb(255 255 255);
+//        --mat-sys-color-error-container: rgb(255 217 220);
+//        --mat-sys-color-on-error-container: rgb(114 51 60);
+//        --mat-sys-color-background: rgb(247 249 255);
+//        --mat-sys-color-on-background: rgb(24 28 32);
+//        --mat-sys-color-surface: rgb(247 249 255);
+//        --mat-sys-color-on-surface: rgb(24 28 32);
+//        --mat-sys-color-surface-variant: rgb(221 227 234);
+//        --mat-sys-color-on-surface-variant: rgb(65 71 77);
+//        --mat-sys-color-outline: rgb(114 120 126);
+//        --mat-sys-color-outline-variant: rgb(193 199 206);
+//        --mat-sys-color-shadow: rgb(0 0 0);
+//        --mat-sys-color-scrim: rgb(0 0 0);
+//        --mat-sys-color-inverse-surface: rgb(45 49 53);
+//        --mat-sys-color-inverse-on-surface: rgb(238 241 246);
+//        --mat-sys-color-inverse-primary: rgb(149 205 247);
+//        --mat-sys-color-primary-fixed: rgb(201 230 255);
+//        --mat-sys-color-on-primary-fixed: rgb(0 30 47);
+//        --mat-sys-color-primary-fixed-dim: rgb(149 205 247);
+//        --mat-sys-color-on-primary-fixed-variant: rgb(0 75 111);
+//        --mat-sys-color-secondary-fixed: rgb(164 242 214);
+//        --mat-sys-color-on-secondary-fixed: rgb(0 33 24);
+//        --mat-sys-color-secondary-fixed-dim: rgb(136 214 187);
+//        --mat-sys-color-on-secondary-fixed-variant: rgb(0 81 63);
+//        --mat-sys-color-tertiary-fixed: rgb(236 230 141);
+//        --mat-sys-color-on-tertiary-fixed: rgb(30 28 0);
+//        --mat-sys-color-tertiary-fixed-dim: rgb(207 202 116);
+//        --mat-sys-color-on-tertiary-fixed-variant: rgb(76 73 0);
+//        --mat-sys-color-surface-dim: rgb(215 218 223);
+//        --mat-sys-color-surface-bright: rgb(247 249 255);
+//        --mat-sys-color-surface-container-lowest: rgb(255 255 255);
+//        --mat-sys-color-surface-container-low: rgb(241 244 249);
+//        --mat-sys-color-surface-container: rgb(235 238 243);
+//        --mat-sys-color-surface-container-high: rgb(229 232 237);
+//        --mat-sys-color-surface-container-highest: rgb(224 227 232);
+//
+//
+//  //  @include mat.theme(
+//  //                (
+//  //                    color: (
+//  //                            primary: #006492,
+//  //                            on-primary: #ffffff,
+//  //                            primary-container: #c9e6ff,
+//  //                            on-primary-container: #001e2f,
+//  //                            inverse-primary: #8aceff,
+//  //                            primary-fixed: #c9e6ff,
+//  //                            primary-fixed-dim: #8aceff,
+//  //                            on-primary-fixed: #001e2f,
+//  //                            on-primary-fixed-variant: #004b6f,
+//  //                            secondary: #006b54,
+//  //                            on-secondary: #ffffff,
+//  //                            secondary-container: #5ffccf,
+//  //                            on-secondary-container: #002118,
+//  //                            secondary-fixed: #5ffccf,
+//  //                            secondary-fixed-dim: #38dfb4,
+//  //                            on-secondary-fixed: #002118,
+//  //                            on-secondary-fixed-variant: #00513f,
+//  //                            tertiary: #656100,
+//  //                            on-tertiary: #ffffff,
+//  //                            tertiary-container: #efe750,
+//  //                            on-tertiary-container: #1e1c00,
+//  //                            tertiary-fixed: #efe750,
+//  //                            tertiary-fixed-dim: #d3cb35,
+//  //                            on-tertiary-fixed: #1e1c00,
+//  //                            on-tertiary-fixed-variant: #4c4900,
+//  //                            background: #fcf8f8,
+//  //                            on-background: #1c1b1c,
+//  //                            surface: #fcf8f8,
+//  //                            surface-dim: #dcd9d9,
+//  //                            surface-bright: #fcf8f8,
+//  //                            surface-container-lowest: #ffffff,
+//  //                            surface-container-low: #f6f3f3,
+//  //                            surface-container: #f0eded,
+//  //                            surface-container-high: #ebe7e7,
+//  //                            surface-container-highest: #e5e2e2,
+//  //                            on-surface: #1c1b1c,
+//  //                            shadow: #000000,
+//  //                            scrim: #000000,
+//  //                            surface-tint: #5a5f64,
+//  //                            inverse-surface: #313030,
+//  //                            inverse-on-surface: #f3f0f0,
+//  //                            outline: #75777b,
+//  //                            outline-variant: #c4c7cb,
+//  //                            neutral: #787777,
+//  //                            neutral10: #1c1b1c,
+//  //                            error: #ba1a1a,
+//  //                            error-container: #ffdad6,
+//  //                            on-error: #ffffff,
+//  //                            on-error-container: #410002,
+//  //                            surface-variant: #e0e3e7,
+//  //                            on-surface-variant: #44474b,
+//  //                            neutral-variant: #74777b,
+//  //                            neutral-variant20: #2d3134,
+//  //                            inverse-secondary: #38dfb4,
+//  //                            inverse-tertiary: #d3cb35,
+//  //                    ),
+//  //                        typography: (
+//  //                                plain-family: Roboto,
+//  //                                brand-family: Roboto,
+//  //                                bold-weight: 900,
+//  //                                medium-weight: 500,
+//  //                                regular-weight: 300,
+//  //                        ),
+//  //                        density: 0,
+//  //                )
+//  //);
+//
+//  //@include mat.theme-overrides(
+//  //                (
+//  //                        primary: #006492,
+//  //                        on-primary: #ffffff,
+//  //                        primary-container: #c9e6ff,
+//  //                        on-primary-container: #001e2f,
+//  //                        inverse-primary: #8aceff,
+//  //                        primary-fixed: #c9e6ff,
+//  //                        primary-fixed-dim: #8aceff,
+//  //                        on-primary-fixed: #001e2f,
+//  //                        on-primary-fixed-variant: #004b6f,
+//  //                        secondary: #006b54,
+//  //                        on-secondary: #ffffff,
+//  //                        secondary-container: #5ffccf,
+//  //                        on-secondary-container: #002118,
+//  //                        secondary-fixed: #5ffccf,
+//  //                        secondary-fixed-dim: #38dfb4,
+//  //                        on-secondary-fixed: #002118,
+//  //                        on-secondary-fixed-variant: #00513f,
+//  //                        tertiary: #656100,
+//  //                        on-tertiary: #ffffff,
+//  //                        tertiary-container: #efe750,
+//  //                        on-tertiary-container: #1e1c00,
+//  //                        tertiary-fixed: #efe750,
+//  //                        tertiary-fixed-dim: #d3cb35,
+//  //                        on-tertiary-fixed: #1e1c00,
+//  //                        on-tertiary-fixed-variant: #4c4900,
+//  //                        background: #fcf8f8,
+//  //                        on-background: #1c1b1c,
+//  //                        surface: #fcf8f8,
+//  //                        surface-dim: #dcd9d9,
+//  //                        surface-bright: #fcf8f8,
+//  //                        surface-container-lowest: #ffffff,
+//  //                        surface-container-low: #f6f3f3,
+//  //                        surface-container: #f0eded,
+//  //                        surface-container-high: #ebe7e7,
+//  //                        surface-container-highest: #e5e2e2,
+//  //                        on-surface: #1c1b1c,
+//  //                        shadow: #000000,
+//  //                        scrim: #000000,
+//  //                        surface-tint: #5a5f64,
+//  //                        inverse-surface: #313030,
+//  //                        inverse-on-surface: #f3f0f0,
+//  //                        outline: #75777b,
+//  //                        outline-variant: #c4c7cb,
+//  //                        neutral: #787777,
+//  //                        neutral10: #1c1b1c,
+//  //                        error: #ba1a1a,
+//  //                        error-container: #ffdad6,
+//  //                        on-error: #ffffff,
+//  //                        on-error-container: #410002,
+//  //                        surface-variant: #e0e3e7,
+//  //                        on-surface-variant: #44474b,
+//  //                        neutral-variant: #74777b,
+//  //                        neutral-variant20: #2d3134,
+//  //                        inverse-secondary: #38dfb4,
+//  //                        inverse-tertiary: #d3cb35,
+//  //                )
+//  //);
+//}
+//
+///* Dark Theme */
+//.dark {
+//        --md-sys-color-primary: rgb(149 205 247);
+//        --md-sys-color-surface-tint: rgb(149 205 247);
+//        --md-sys-color-on-primary: rgb(0 52 78);
+//        --md-sys-color-primary-container: rgb(0 75 111);
+//        --md-sys-color-on-primary-container: rgb(201 230 255);
+//        --md-sys-color-secondary: rgb(136 214 187);
+//        --md-sys-color-on-secondary: rgb(0 56 42);
+//        --md-sys-color-secondary-container: rgb(0 81 63);
+//        --md-sys-color-on-secondary-container: rgb(164 242 214);
+//        --md-sys-color-tertiary: rgb(207 202 116);
+//        --md-sys-color-on-tertiary: rgb(52 50 0);
+//        --md-sys-color-tertiary-container: rgb(76 73 0);
+//        --md-sys-color-on-tertiary-container: rgb(236 230 141);
+//        --md-sys-color-error: rgb(255 178 186);
+//        --md-sys-color-on-error: rgb(86 29 38);
+//        --md-sys-color-error-container: rgb(114 51 60);
+//        --md-sys-color-on-error-container: rgb(255 217 220);
+//        --md-sys-color-background: rgb(16 20 23);
+//        --md-sys-color-on-background: rgb(224 227 232);
+//        --md-sys-color-surface: rgb(16 20 23);
+//        --md-sys-color-on-surface: rgb(224 227 232);
+//        --md-sys-color-surface-variant: rgb(65 71 77);
+//        --md-sys-color-on-surface-variant: rgb(193 199 206);
+//        --md-sys-color-outline: rgb(139 145 152);
+//        --md-sys-color-outline-variant: rgb(65 71 77);
+//        --md-sys-color-shadow: rgb(0 0 0);
+//        --md-sys-color-scrim: rgb(0 0 0);
+//        --md-sys-color-inverse-surface: rgb(224 227 232);
+//        --md-sys-color-inverse-on-surface: rgb(45 49 53);
+//        --md-sys-color-inverse-primary: rgb(38 100 137);
+//        --md-sys-color-primary-fixed: rgb(201 230 255);
+//        --md-sys-color-on-primary-fixed: rgb(0 30 47);
+//        --md-sys-color-primary-fixed-dim: rgb(149 205 247);
+//        --md-sys-color-on-primary-fixed-variant: rgb(0 75 111);
+//        --md-sys-color-secondary-fixed: rgb(164 242 214);
+//        --md-sys-color-on-secondary-fixed: rgb(0 33 24);
+//        --md-sys-color-secondary-fixed-dim: rgb(136 214 187);
+//        --md-sys-color-on-secondary-fixed-variant: rgb(0 81 63);
+//        --md-sys-color-tertiary-fixed: rgb(236 230 141);
+//        --md-sys-color-on-tertiary-fixed: rgb(30 28 0);
+//        --md-sys-color-tertiary-fixed-dim: rgb(207 202 116);
+//        --md-sys-color-on-tertiary-fixed-variant: rgb(76 73 0);
+//        --md-sys-color-surface-dim: rgb(16 20 23);
+//        --md-sys-color-surface-bright: rgb(54 58 62);
+//        --md-sys-color-surface-container-lowest: rgb(11 15 18);
+//        --md-sys-color-surface-container-low: rgb(24 28 32);
+//        --md-sys-color-surface-container: rgb(28 32 36);
+//        --md-sys-color-surface-container-high: rgb(38 42 46);
+//        --md-sys-color-surface-container-highest: rgb(49 53 57);
+//
+//  //  @include mat.theme-overrides(
+//  //                (
+//  //                        primary: #8aceff,
+//  //                        on-primary: #00344e,
+//  //                        primary-container: #004b6f,
+//  //                        on-primary-container: #c9e6ff,
+//  //                        inverse-primary: #006492,
+//  //                        primary-fixed: #c9e6ff,
+//  //                        primary-fixed-dim: #8aceff,
+//  //                        on-primary-fixed: #001e2f,
+//  //                        on-primary-fixed-variant: #004b6f,
+//  //                        secondary: #38dfb4,
+//  //                        on-secondary: #00382a,
+//  //                        secondary-container: #00513f,
+//  //                        on-secondary-container: #5ffccf,
+//  //                        secondary-fixed: #5ffccf,
+//  //                        secondary-fixed-dim: #38dfb4,
+//  //                        on-secondary-fixed: #002118,
+//  //                        on-secondary-fixed-variant: #00513f,
+//  //                        tertiary: #d3cb35,
+//  //                        on-tertiary: #343200,
+//  //                        tertiary-container: #4c4900,
+//  //                        on-tertiary-container: #efe750,
+//  //                        tertiary-fixed: #efe750,
+//  //                        tertiary-fixed-dim: #d3cb35,
+//  //                        on-tertiary-fixed: #1e1c00,
+//  //                        on-tertiary-fixed-variant: #4c4900,
+//  //                        background: #131314,
+//  //                        on-background: #e5e2e2,
+//  //                        surface: #131314,
+//  //                        surface-dim: #131314,
+//  //                        surface-bright: #393939,
+//  //                        surface-container-lowest: #0e0e0e,
+//  //                        surface-container-low: #1c1b1c,
+//  //                        surface-container: #201f20,
+//  //                        surface-container-high: #2a2a2a,
+//  //                        surface-container-highest: #353535,
+//  //                        on-surface: #e5e2e2,
+//  //                        shadow: #000000,
+//  //                        scrim: #000000,
+//  //                        surface-tint: #c2c7cc,
+//  //                        inverse-surface: #e5e2e2,
+//  //                        inverse-on-surface: #313030,
+//  //                        outline: #8e9194,
+//  //                        outline-variant: #44474b,
+//  //                        neutral: #787777,
+//  //                        neutral10: #1c1b1c,
+//  //                        error: #ffb4ab,
+//  //                        error-container: #93000a,
+//  //                        on-error: #690005,
+//  //                        on-error-container: #ffdad6,
+//  //                        surface-variant: #44474b,
+//  //                        on-surface-variant: #c4c7cb,
+//  //                        neutral-variant: #74777b,
+//  //                        neutral-variant20: #2d3134,
+//  //                        inverse-secondary: #006b54,
+//  //                        inverse-tertiary: #656100,
+//  //                )
+//  //);
+//}
+//
+//
+////$theme: mat.define-theme();
+//html {
+//    font-family: Roboto, sans-serif;
+//
+//
+//    //@include mat.all-component-themes($theme);
+//    //@include mat.color-variants-backwards-compatibility($theme);
+//}

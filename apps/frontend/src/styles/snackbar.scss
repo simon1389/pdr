@@ -1,0 +1,28 @@
+@use '@angular/material' as mat;
+
+mat-snack-bar-container {
+    &.error {
+        @include mat.snack-bar-overrides((
+            button-color: white,
+            container-color: red,
+            supporting-text-color: white,
+        ));
+        white-space: pre-wrap;
+    }
+    &.success {
+        @include mat.snack-bar-overrides((
+            button-color: white,
+            container-color: green,
+            supporting-text-color: white,
+        ));
+        white-space: pre-wrap;
+    }
+    &.info {
+        @include mat.snack-bar-overrides((
+            button-color: white,
+            container-color: #d5970c,
+            supporting-text-color: white,
+        ));
+        white-space: pre-wrap;
+    }
+}

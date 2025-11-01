@@ -1,0 +1,35 @@
+@use '@angular/material' as mat;
+@use 'styles/snackbar.scss';
+@use 'styles/m3-overrides.scss';
+@use 'styles/generated-theme-colors.scss' as themes;
+
+@mixin apply-dark-mode {
+    color-scheme: dark;
+}
+
+/* You can add global styles to this file, and also import other style files */
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+html.dark {
+    @include apply-dark-mode;
+}
+
+html {
+    @include mat.theme(
+        (
+            color: (
+                primary: themes.$primary-palette,
+                tertiary: themes.$tertiary-palette,
+            ),
+            typography: Roboto,
+            density: 0
+        )
+    )
+}
+
+.cdk-global-overlay-wrapper {
+    overflow: auto;
+}

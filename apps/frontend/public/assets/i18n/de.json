@@ -1,0 +1,53 @@
+{
+    "welcome":  "PDR Task - Frontend",
+    "users": {
+        "details": {
+            "id": "Benutzer-ID",
+            "firstname": "Vorname",
+            "lastname": "Nachname",
+            "email": "Email-Adresse",
+            "role": "Rolle",
+            "birthdate": "Geburtsdatum",
+            "phone": "Telefonnummer",
+            "form-invalid": "Das Formular enthält ungültige Werte.",
+            "create-new-user": "Neuen Benutzer erstellen",
+            "save": "Speichern"
+        },
+        "roles": {
+            "viewer": "Leser",
+            "editor": "Editor",
+            "admin": "Administrator"
+        },
+        "user-list": {
+            "headline": "Benutzerliste",
+            "no-matching-found": "Kein Benutzer gefunden",
+            "id": "User-ID",
+            "name": "Name",
+            "email": "Email-Adresse",
+            "role": "Rolle",
+            "data-status": {
+                "loading": "Benutzerdaten werden geladen...",
+                "reloading": "Daten werden aktualisiert...",
+                "error": "Fehler beim Laden der Benutzerdaten!"
+            },
+            "search": "Namen suchen"
+        }
+    },
+    "validation-errors": {
+        "admin-phone-required": "Administratoren müssen eine Telefonnummer angegeben",
+        "admin-birthdate-required": "Administratoren müssen ihr Geburtsdatum angegeben",
+        "editor-phone-required": "Editoren müssen eine Telefonnummer angegeben",
+        "invalid-email-format": "Email-Adressformat ist ungültig",
+        "phone-invalid-format": "Telefonnummer muss ein gültiges Format haben",
+        "email-required": "Email-Adresse ist erforderlich",
+        "firstname-required": "Vorname ist erforderlich",
+        "lastname-required": "Nachname ist erforderlich",
+        "id-must-be-positive": "ID muss eine positive Zahl sein",
+        "invalid-role": "Rolle muss eine der folgenden sein: Leser, Editor, Administrator",
+        "invalid-date-format": "Ungültiges Datumsformat (YYYY-MM-DD)"
+    },
+    "errors": {
+        "user-id-already-exists": "Benutzer-ID existiert bereits",
+        "user-not-found": "Benutzer nicht gefunden"
+    }
+}

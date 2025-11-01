@@ -1,0 +1,45 @@
+@use '@angular/material' as mat;
+
+:host {
+    display: grid;
+    overflow: auto;
+    height: 100%;
+    max-height: 100%;
+}
+
+.user-search-field {
+    margin-left: 32px;
+}
+
+.loading-container {
+    display: flex;
+    place-items: center;
+
+    @include mat.progress-spinner-overrides((
+        active-indicator-color: var(--mat-toolbar-container-text-color)
+    ));
+
+    mat-spinner {
+        margin: 0 16px 0 32px;
+
+        &.invisible {
+            visibility: hidden;
+        }
+    }
+
+    i {
+        font-size: 16px
+    }
+}
+
+mat-table {
+    overflow: auto;
+
+    mat-header-row {
+        font-weight: bold;
+    }
+}
+
+.spacer {
+    flex-grow: 1;
+}

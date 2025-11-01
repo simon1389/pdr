@@ -1,0 +1,17 @@
+<mat-toolbar>
+    {{'welcome' | translate}}
+    <span class="spacer"></span>
+    <button matButton="elevated" [routerLink]="['users']" routerLinkActive="active">Users</button>
+    <button matButton="elevated" [routerLink]="['smiley']" routerLinkActive="active">Smiley</button>
+    <span class="spacer"></span>
+    <mat-select [value]="currentLanguage" (valueChange)="switchLanguage($event)">
+        @for(lang of availableLanguages; track lang) {
+            <mat-option [value]="lang">{{lang | uppercase}}</mat-option>
+        }
+    </mat-select>
+    <button matButton (click)="toggleDarkMode()">{{darkModeLabel}}</button>
+</mat-toolbar>
+<div class="content">
+  <router-outlet></router-outlet>
+</div>
+
